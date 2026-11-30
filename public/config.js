@@ -21,9 +21,7 @@ export const firebaseConfig = {
 };
 
 // reCAPTCHA Enterprise site key used by App Check in production.
-// TODO: Firebase console > Security > App Check > Apps tab > (Web app) >
-//       register with reCAPTCHA Enterprise, then paste the site key here.
-export const RECAPTCHA_ENTERPRISE_SITE_KEY = "TODO_RECAPTCHA_ENTERPRISE_SITE_KEY";
+export const RECAPTCHA_ENTERPRISE_SITE_KEY = "6LdZ_zkuAAAAAFJfoXI0K4KKrf4b7QhbFxwlWj4f";
 
 // When true on localhost, App Check uses the debug-token flow.
 // The browser console prints "AppCheck debug token: ..." on first load;
