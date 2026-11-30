@@ -9,8 +9,9 @@
 - firebase CLI：未インストール（2026-11-30 時点）、ログイン設定ファイルもなし
 
 ## 残作業
-1. config.js の TODO（apiKey, storageBucket, messagingSenderId, appId, reCAPTCHA Enterprise サイトキー）を埋める
-2. コンソールで AI Logic（Gemini Developer API）有効化、App Check 登録、デバッグトークン登録
+1. （完了・フェーズ2）config.js の Firebase 実値（apiKey, storageBucket, messagingSenderId, appId）を反映
+2. （完了）AI Logic（Gemini Developer API）有効化
+2b. **残作業：App Check の reCAPTCHA Enterprise 登録とデバッグトークン登録**（RECAPTCHA_ENTERPRISE_SITE_KEY は config.js にプレースホルダのまま）
 3. Chrome で3モードの実機確認（未実施）
 4. firebase-tools 導入 → login → deploy（公開は要承認）
 5. デモ動画・スクショ、Devpost 提出（提出は要承認）

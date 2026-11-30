@@ -12,12 +12,12 @@
 // or App Check debug tokens in this file.
 
 export const firebaseConfig = {
-  apiKey: "TODO_API_KEY", // TODO: Project settings > General > Your apps > Web app > apiKey
-  authDomain: "sara-hybrid-memo.firebaseapp.com", // TODO: confirm in the same Config snippet
+  apiKey: "AIzaSyCO5j8gn5H7HS6n9LP4R27nmrq2DG70ypw",
+  authDomain: "sara-hybrid-memo.firebaseapp.com",
   projectId: "sara-hybrid-memo",
-  storageBucket: "TODO_STORAGE_BUCKET", // TODO: copy from Config snippet (e.g. sara-hybrid-memo.firebasestorage.app)
-  messagingSenderId: "TODO_MESSAGING_SENDER_ID", // TODO: copy from Config snippet
-  appId: "TODO_APP_ID", // TODO: copy from Config snippet (format 1:<number>:web:<hex>)
+  storageBucket: "sara-hybrid-memo.firebasestorage.app",
+  messagingSenderId: "947517578987",
+  appId: "1:947517578987:web:3eec01aed753d23da028ae",
 };
 
 // reCAPTCHA Enterprise site key used by App Check in production.
