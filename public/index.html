@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Private Memo Organizer — Hybrid AI with Firebase AI Logic</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>Private Memo Organizer</h1>
+    <p class="sub">Hybrid AI with Firebase AI Logic — on-device first, cloud only when you choose.</p>
+  </header>
+
+  <main>
+    <section id="env">
+      <div>App Check: <span id="appcheck-status">initializing…</span></div>
+      <div>On-device model (Gemini Nano via Chrome Prompt API): <span id="ondevice-status">checking…</span></div>
+    </section>
+
+    <section>
+      <label for="memo">Memo</label>
+      <textarea id="memo" rows="10" placeholder="Paste or type your memo here…"></textarea>
+    </section>
+
+    <section id="modes" role="radiogroup" aria-label="Inference mode">
+      <label class="mode">
+        <input type="radio" name="mode" value="confidential" checked />
+        <span class="badge badge-ondevice">ON-DEVICE</span>
+        <strong>Confidential memo</strong>
+        <small>Classify &amp; redact sensitive info. Runs only on this device. Never sent to the cloud.</small>
+      </label>
+      <label class="mode">
+        <input type="radio" name="mode" value="rewrite" />
+        <span class="badge badge-prefer">PREFER ON-DEVICE</span>
+        <strong>Summarize / rewrite</strong>
+        <small>Uses on-device model when available; falls back to cloud Gemini otherwise.</small>
+      </label>
+      <label class="mode">
+        <input type="radio" name="mode" value="actions" />
+        <span class="badge badge-cloud">CLOUD</span>
+        <strong>Extract action items (long text)</strong>
+        <small>Uses cloud Gemini via Firebase AI Logic for long inputs.</small>
+      </label>
+    </section>
+
+    <section id="rewrite-options" hidden>
+      <label for="rewrite-task">Task</label>
+      <select id="rewrite-task">
+        <option value="summarize">Summarize</option>
+        <option value="rewrite">Rewrite clearly</option>
+      </select>
+    </section>
+
+    <section>
+      <button id="run">Run</button>
+      <span id="progress"></span>
+    </section>
+
+    <section id="result-box">
+      <div>Executed on: <span id="source" class="badge">—</span></div>
+      <pre id="output"></pre>
+    </section>
+  </main>
+
+  <footer>
+    All inference goes through Firebase AI Logic (<code>firebase/ai</code>). Protected by Firebase App Check.
+  </footer>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
